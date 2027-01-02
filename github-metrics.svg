@@ -82,18 +82,18 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 2.94mb of code in 1799 edited files across 252 commits</small>
+                <small>estimation from 2.86mb of code in 1737 edited files across 244 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="347.9460983885763" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="347.9460983885763" y="0" width="111.33114481787048" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.27724320644677" y="0" width="0.20650194101521535" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.483745147462" y="0" width="0.18885013575279064" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.67259528321483" y="0" width="0.16466958059878414" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.8372648638136" y="0" width="0.16273513618646362" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="343.5343939279701" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="343.5343939279701" y="0" width="115.71439342531855" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.24878735328866" y="0" width="0.21463218477468649" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.4634195380633" y="0" width="0.1962854055140868" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.6597049435774" y="0" width="0.17115283118449823" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.83085777476197" y="0" width="0.16914222523813113" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -105,8 +105,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>30k lines</div>
-                                <div>75.64%</div>
+                                <div>28.7k lines</div>
+                                <div>74.68%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -118,7 +118,7 @@
                             </div>
                             <small>
                                 <div>13 lines</div>
-                                <div>0.04%</div>
+                                <div>0.05%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -144,7 +144,7 @@
                             </div>
                             <small>
                                 <div>10k lines</div>
-                                <div>24.2%</div>
+                                <div>25.16%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -184,7 +184,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 2 Jan 2027, 05:56:22 (timezone UTC) with lowlighter/metrics@3.34.0</span>
+                <span>Last updated 2 Jan 2027, 15:29:18 (timezone UTC) with lowlighter/metrics@3.34.0</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
